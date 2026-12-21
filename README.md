@@ -67,12 +67,6 @@ to improve productivity and engineering workflows.
 - Artificial Intelligence
 - Open Source
 
-## GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=StoryTW&show_icons=true&theme=transparent&hide_border=true" />
-</p>
-
 ---
 
 <p align="center">
