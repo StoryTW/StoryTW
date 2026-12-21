@@ -23,31 +23,36 @@ to improve productivity and engineering workflows.
 
 ### Frontend
 
-[![Frontend](https://skillicons.dev/icons?i=js,ts,react,nextjs,html,css,sass,vite)](https://skillicons.dev)
+[![Frontend](https://skillicons.dev/icons?i=js,ts,react,nextjs,redux,html,css,sass,vite)](https://skillicons.dev)
 
-- JavaScript / TypeScript
-- React / Next.js
-- React Native
-- Redux Toolkit / Zustand / TanStack Query
+- **Core:** JavaScript, TypeScript, React, Next.js
+- **State Management:** Redux Toolkit, Zustand
+- **Server State:** TanStack Query
+- **Mobile:** React Native
+- **Build Tools:** Vite
 
 ### Backend
 
 [![Backend](https://skillicons.dev/icons?i=go,postgres,redis,rabbitmq)](https://skillicons.dev)
 
-- Go (Golang)
-- PostgreSQL
-- Redis
-- RabbitMQ
-- REST API
+- **Core:** Go (Golang)
+- **Frameworks & Routers:** Chi
+- **Databases:** PostgreSQL
+- **Database Tools:** pgx, sqlc, Goose
+- **Caching:** Redis
+- **Message Brokers:** RabbitMQ
+- **API & Communication:** REST, gRPC, Protocol Buffers
+- **Documentation:** Swagger, OpenAPI
+- **Architecture:** Microservices, Event-Driven Architecture
 
 ### Development & Infrastructure
 
-[![Tools](https://skillicons.dev/icons?i=docker,git,github,linux,nginx,vscode)](https://skillicons.dev)
+[![Tools](https://skillicons.dev/icons?i=docker,git,github,gitlab,linux,nginx,vscode)](https://skillicons.dev)
 
-- Docker
-- Git / GitHub
-- ESLint / Prettier
-- CI/CD
+- **Containerization:** Docker
+- **Version Control:** Git, GitHub, GitLab
+- **Code Quality:** ESLint, Oxlint, Prettier
+- **Infrastructure:** Nginx, Linux, CI/CD
 
 ### AI & Developer Productivity
 
